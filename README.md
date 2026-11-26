@@ -1,3 +1,11 @@
+# SQL Murder Mystery Walkthrough
+
+An educational SQL investigation with queries and screenshots from the
+[Northwestern Knight Lab SQL Murder Mystery](https://mystery.knightlab.com/).
+This repository documents a solution; the original puzzle and database belong to
+their respective authors. Spoilers follow. There is no application, automated test
+suite, or CI pipeline here.
+
 <details>
   <summary>SPOILER WARNING! HOW I WENT THROUGH AND SOLVED THE <a href="https://mystery.knightlab.com">SQL MURDER MYSTERY</a></summary>
 
